@@ -5,6 +5,7 @@
 * Django 1.11
 * redis
 * sqlite3
+* django-channels 0.17.3
 
 ## 세팅 방법
 1. requiremenst 설치\
