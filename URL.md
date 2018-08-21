@@ -9,10 +9,10 @@
 2. 로그인 페이지\
 <code>GET /login</code>
 
-3. 회원가입 페이지\
-- 회원가입 페이지
+3. 회원가입 페이지
+- 회원가입 페이지 조회\
 <code>GET /signup</code>
-- 회원가입 submit
+- 회원가입 완료(제출)\
 <code>POST /signup</code>
 * 회원가입 완료시 Chat list 페이지로 이동 
 
