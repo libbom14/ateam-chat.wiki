@@ -8,14 +8,18 @@
 * django-channels 0.17.3
 
 ## 세팅 방법
-1. requiremenst 설치\
+1. venv 내에서 requiremenst 설치\
 <code>pip install -r requirements.txt</code>
-2. migrate\
-<code>python manage.py migrate</code>
+2. ateam-chat 폴더 하위의 manage.py migrate 실행\
+<code>python manage.py migrate</code>\
+또는\
+<code>manage.py@ateam-chat > migrate</code>
 3. redis 설치 및 서버 실행
 > https://redis.io/topics/quickstart
-4. run server\
-<code>python manage.py runserver</code>
+4. Run Server\
+<code>python manage.py runserver</code>\
+또는\
+<code>manage.py@ateam-chat > runserver</code>
 
 ## 실행(테스트) 방법
 1. 브라우져에서 서버 접속
